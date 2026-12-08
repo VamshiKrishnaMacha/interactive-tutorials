@@ -1,3 +1,36 @@
+<p align="center"><img src="docs/portfolio-banner.svg" alt="Interactive Programming Tutorials" width="100%"></p>
+<p align="center">
+  <img alt="Open Source" src="https://img.shields.io/badge/Open%20Source-0f3452?style=for-the-badge">
+  <img alt="Python" src="https://img.shields.io/badge/Python-0f3452?style=for-the-badge">
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-0f3452?style=for-the-badge">
+</p>
+<p align="center"><a href="#repository-navigation"><img alt="Browse" src="https://img.shields.io/badge/BROWSE-REPOSITORY-0f766e?style=for-the-badge"></a> <a href="https://github.com/VamshiKrishnaMacha/interactive-tutorials/issues"><img alt="Issues" src="https://img.shields.io/badge/OPEN-ISSUES-334155?style=for-the-badge"></a></p>
+
+This repository is a fork of [ronreiter/interactive-tutorials](https://github.com/ronreiter/interactive-tutorials). The original authors and contributors retain credit; this presentation update does not imply original ownership or authorship of the upstream platform.
+
+[![Upstream project](https://img.shields.io/badge/VIEW-UPSTREAM-0f766e?style=for-the-badge)](https://github.com/ronreiter/interactive-tutorials) [![Learn Python](https://img.shields.io/badge/LEARN-PYTHON-2563eb?style=for-the-badge)](https://www.learnpython.org)
+
+## Repository navigation
+
+[courses/](courses/) · [tutorials/](tutorials/) · [markdown/](markdown/) · [templates/](templates/) · [Dockerfile](Dockerfile) · [Makefile](Makefile) · [LICENSE](LICENSE)
+
+<details open><summary><b>Repository map — selected files</b></summary>
+
+```text
+├── courses/
+├── tutorials/
+├── markdown/
+├── templates/
+├── Dockerfile
+├── Makefile
+└── LICENSE
+```
+</details>
+
+**Keywords:** Open Source · Python · Docker · Choose language · Read tutorial · Practice exercise
+
+## Project documentation
+
 Interactive Tutorials
 =====================
 
