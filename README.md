@@ -10,6 +10,31 @@ This repository is a fork of [ronreiter/interactive-tutorials](https://github.co
 
 [![Upstream project](https://img.shields.io/badge/VIEW-UPSTREAM-0f766e?style=for-the-badge)](https://github.com/ronreiter/interactive-tutorials) [![Learn Python](https://img.shields.io/badge/LEARN-PYTHON-2563eb?style=for-the-badge)](https://www.learnpython.org)
 
+## Technical case study
+
+<p align="center"><img src="docs/technical-capabilities.svg" width="100%" alt="Interactive Learning Platform technical capabilities"></p>
+
+An architectural reading of the upstream open-source tutorial platform. This fork retains original attribution; the documentation enhancement is not a claim of authorship of its application code.
+
+### Implementation evidence
+
+| Technical layer | Evidence |
+|---|---|
+| **Content layer** | courses.json, tutorial files and Markdown conversion |
+| **Application layer** | Flask routes, templates, language-domain configuration |
+| **Execution layer** | IDEOne client submits code and polls for execution results |
+| **Development layer** | Docker Compose, Makefile and app.env.example |
+
+### Validation and engineering roadmap
+
+The execution service requires appropriate credentials. Upstream dependencies, security controls, sandbox guarantees and service availability have not been tested here. Contributions should be made with original attribution and reviewed against upstream licensing.
+
+### Technical competencies and search keywords
+
+Open Source, Flask, Python, Markdown, Content Management, Localization, Template Rendering, REST Service Integration, Remote Code Execution Service, Docker Compose, Makefile, Web Application Architecture.
+
+---
+
 ## Repository navigation
 
 [courses/](courses/) · [tutorials/](tutorials/) · [markdown/](markdown/) · [templates/](templates/) · [Dockerfile](Dockerfile) · [Makefile](Makefile) · [LICENSE](LICENSE)
