@@ -10,6 +10,23 @@ This repository is a fork of [ronreiter/interactive-tutorials](https://github.co
 
 [![Upstream project](https://img.shields.io/badge/VIEW-UPSTREAM-0f766e?style=for-the-badge)](https://github.com/ronreiter/interactive-tutorials) [![Learn Python](https://img.shields.io/badge/LEARN-PYTHON-2563eb?style=for-the-badge)](https://www.learnpython.org)
 
+## From lesson to execution
+
+<p align="center"><img src="graphics/tutorial-storyboard.svg" width="100%" alt="Illustrative Markdown lesson, Flask and IDEOne execution, and learner output"></p>
+
+**Problem:** Reading a programming tutorial is useful, but a learner also needs to experiment with code and inspect its output. **Solution:** the upstream platform combines Markdown lessons, Flask rendering and remote execution via IDEOne. This repository is a fork of [ronreiter/interactive-tutorials](https://github.com/ronreiter/interactive-tutorials); original authors retain credit.
+
+| Layer | Inspect |
+|---|---|
+| Content | [Tutorials](tutorials/) and [courses metadata](courses.json) |
+| Server | [Flask application](main.py) |
+| Execution | [IDEOne integration](ideone/) |
+| Local runtime | [Docker Compose](docker-compose.yaml), [Makefile](Makefile) |
+
+*The illustration is conceptual; execution availability and upstream dependencies have not been tested.*
+
+---
+
 ## Technical case study
 
 <p align="center"><img src="docs/technical-capabilities.svg" width="100%" alt="Interactive Learning Platform technical capabilities"></p>
